@@ -1,0 +1,48 @@
+import { Employee } from "@/types/employee";
+
+export const employees: Employee[] = [
+  {
+    id: 1,
+    fullName: "Rahul Sharma",
+    email: "rahul@gmail.com",
+    phone: "+91 9876543210",
+    department: "Sales",
+    designation: "Manager",
+    salary: 65000,
+    joiningDate: "12 Jan 2025",
+    status: "Active",
+  },
+  {
+    id: 2,
+    fullName: "Priya Patel",
+    email: "priya@gmail.com",
+    phone: "+91 9876543211",
+    department: "HR",
+    designation: "Executive",
+    salary: 45000,
+    joiningDate: "15 Mar 2025",
+    status: "Active",
+  },
+  {
+    id: 3,
+    fullName: "Amit Shah",
+    email: "amit@gmail.com",
+    phone: "+91 9876543212",
+    department: "Marketing",
+    designation: "Team Lead",
+    salary: 72000,
+    joiningDate: "02 Jul 2024",
+    status: "On Leave",
+  },
+  {
+    id: 4,
+    fullName: "Neha Joshi",
+    email: "neha@gmail.com",
+    phone: "+91 9876543213",
+    department: "Support",
+    designation: "Executive",
+    salary: 38000,
+    joiningDate: "18 Sep 2023",
+    status: "Inactive",
+  },
+];
