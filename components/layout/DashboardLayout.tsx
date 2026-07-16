@@ -1,9 +1,6 @@
 "use client";
 
-import { useState } from "react";
-
 import Header from "./Header";
-import Sidebar from "./Sidebar";
 
 interface Props {
   children: React.ReactNode;
@@ -12,23 +9,12 @@ interface Props {
 export default function DashboardLayout({
   children,
 }: Props) {
-  const [sidebarOpen, setSidebarOpen] = useState(false);
-
   return (
     <>
-      <Sidebar
-        open={sidebarOpen}
-        onClose={() => setSidebarOpen(false)}
-      />
+      <Header />
 
-      <Header
-        onMenuClick={() =>
-          setSidebarOpen((prev) => !prev)
-        }
-      />
-
-      <main className="min-h-screen bg-slate-50 pt-16 sm:pt-18 lg:pt-20 lg:ml-72">
-        <div className="px-4 py-4 sm:px-6 sm:py-6 lg:px-8 lg:py-8">
+      <main className="min-h-screen bg-slate-50 pt-[64px] lg:pt-[120px]">
+        <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 sm:py-6 lg:px-8 lg:py-8">
           {children}
         </div>
       </main>
